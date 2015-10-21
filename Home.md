@@ -17,4 +17,6 @@ After, you have cloned this repo into your pc. Go to "webcam_capture" directory,
 >>./webcam_capture
 
 **PACKAGE needed**
--cmake:    >> sudo apt-get install cmake
+
+-cmake:    
+>> sudo apt-get install cmake

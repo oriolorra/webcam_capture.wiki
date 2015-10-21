@@ -7,9 +7,13 @@ For the moment, this code just recognizes webcams plugged in your PC. For defaul
 After, you have cloned this repo into your pc. Go to "webcam_capture" directory, and execute this:
 
 >>mkdir build (if you already do not have this folder)
+
 >>cd build
+
 >>cmake ..
+
 >>make
+
 >>./webcam_capture
 
 **PACKAGE needed**
